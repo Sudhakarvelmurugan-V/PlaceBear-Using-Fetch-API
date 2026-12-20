@@ -77,7 +77,7 @@ Task-16.2-PlaceBear/
 
 1. Clone the repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://sudhakarvelmurugan-v.github.io/PlaceBear-Using-Fetch-API/
 
 2. Open the project folder.
 
@@ -97,9 +97,13 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 - Manipulating HTML elements using JavaScript.
 - Creating responsive web applications.
 
-🌐 Live Demo
+🌐 Live Demo with vercel:
 
-Netlify URL: Add your deployed website link here.
+..
+
+Linkedin link:
+
+https://www.linkedin.com/in/sudhakar-v612
 
 👨‍💻 Author
 
