@@ -99,7 +99,7 @@ https://sudhakarvelmurugan-v.github.io/PlaceBear-Using-Fetch-API/
 
 🌐 Live Demo with vercel:
 
-..
+http://placebear-using-fetch-api.vercel.app/
 
 Linkedin link:
 
