@@ -47,8 +47,8 @@ The API provides bear images based on the requested image dimensions.
 🛠️ Technologies Used
 
 Technology| Purpose
-HTML5| Webpage structure
-CSS3| Styling and responsive design
+HTML| Webpage structure
+CSS| Styling and responsive design
 JavaScript| Application functionality
 Async/Await| Asynchronous image loading
 Promise| Handling image load events
@@ -57,7 +57,7 @@ DOM Manipulation| Updating webpage content
 
 📂 Project Structure
 
-Task-16.2-PlaceBear/
+PlaceBear/
 │
 ├── index.html
 ├── style.css
